@@ -1,0 +1,45 @@
+<?php
+
+declare(strict_types = 1);
+
+namespace CityOfHelsinki\WordPress\Helsinki\Theme\Setup\Context;
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+final class Current_View
+{
+	public function __construct(
+		private ?int $id,
+		private string $title,
+		private string $description,
+		private View_Layout $layout,
+		private Hero_Type $hero_type
+	) {}
+
+	public function id(): ?int
+	{
+		return $this->id;
+	}
+
+	public function title(): string
+	{
+		return $this->title;
+	}
+
+	public function description(): string
+	{
+		return $this->description;
+	}
+
+	public function layout(): View_Layout
+	{
+		return $this->layout;
+	}
+
+	public function hero_type(): Hero_Type
+	{
+		return $this->hero_type;
+	}
+}
