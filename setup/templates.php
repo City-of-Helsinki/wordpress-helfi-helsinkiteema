@@ -4,7 +4,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+use CityOfHelsinki\WordPress\Helsinki\Theme\Setup\Context\Current_View;
+use CityOfHelsinki\WordPress\Helsinki\Theme\Setup\Context\View_Factory;
+
 function helsinki_setup_templates(): void {
+	$view = (new View_Factory())->current_view( get_queried_object() );
+
 	/**
 	 * Search
 	 */
