@@ -128,6 +128,9 @@ function helsinki_files(): array {
 			'notifications' => [
 				'setup',
 			],
+			'hero' => [
+				'setup',
+			],
 			'classes',
 			'class-helsinki-link-symbol-handler',
 			'links',
