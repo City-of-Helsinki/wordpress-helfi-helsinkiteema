@@ -59,7 +59,7 @@ function helsinki_add_ids_to_headings( $block_content, $block ) {
 			$block_content = str_replace( $block_content, preg_replace_callback(
 				"/\<((h2)[^\>]*)\>(.*)(<\/h2>)/sU",
 				"helsinki_add_id_to_heading",
-				$block_content		
+				$block_content
 			), $block_content );
 			//var_dump($block_content);
 		}
@@ -115,7 +115,7 @@ function helsinki_post_content_heading_link_list_items( $blocks, $level = 2 ) {
 	$out = array();
 
 	//block name => block version
-	$multipleHeadings =	
+	$multipleHeadings =
 	array(
 		'hds-wp/accordion' => 2,
 	);
@@ -161,7 +161,7 @@ function helsinki_post_content_heading_link_list_items( $blocks, $level = 2 ) {
 						);
 						if (!in_array($markup, $out)) {
 							$out[] = $markup;
-						}	
+						}
 					}
 				}
 				//register only first heading
