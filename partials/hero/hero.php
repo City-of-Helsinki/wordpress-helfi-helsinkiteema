@@ -1,4 +1,4 @@
-<div class="<?php helsinki_hero_classes( 'hero' ); ?>">
+<div class="<?php helsinki_hero_classes( $args['classes'] ); ?>">
 
 	<?php
 
