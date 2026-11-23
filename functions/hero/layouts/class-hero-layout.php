@@ -1,6 +1,6 @@
 <?php
 
-namespace CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero;
+namespace CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Layouts;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	die();
