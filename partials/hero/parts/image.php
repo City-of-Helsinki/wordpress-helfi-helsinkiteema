@@ -1,4 +1,4 @@
-<figure class="hero__thumbnail" <?php helsinki_hero_image_styles(); ?>>
+<figure class="hero__thumbnail" <?php echo helsinki_element_styles( $args['styles'], true ); ?>>
 	<?php
 
 		/**
