@@ -38,8 +38,23 @@ final class Current_View
 		return $this->layout;
 	}
 
+	public function is_layout( View_Layout $layout ): bool
+	{
+		return $layout === $this->layout;
+	}
+
 	public function hero_type(): Hero_Type
 	{
 		return $this->hero_type;
+	}
+
+	public function is_hero( Hero_Type $hero_type ): bool
+	{
+		return $hero_type === $this->hero_type;
+	}
+
+	public function hero_enabled(): bool
+	{
+		return Hero_Type::DISABLED !== $this->hero_type;
 	}
 }
