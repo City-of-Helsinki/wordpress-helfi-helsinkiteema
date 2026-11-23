@@ -85,7 +85,7 @@ if ( ! function_exists('helsinki_view_classes') ) {
 		if ( is_search() || is_404() ) {
 			helsinki_element_classes( 'view', array( 'view-header' ) );
 		} else {
-			helsinki_hero_classes( 'hero' );
+			helsinki_hero_classes( array( 'hero' ) );
 		}
 	}
 }
