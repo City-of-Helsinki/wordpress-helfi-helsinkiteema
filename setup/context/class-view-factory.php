@@ -74,7 +74,14 @@ final class View_Factory
 
 	private function posts_page( WP_Post $post ): Current_View
 	{
-		return $this->page( $post, false, __FUNCTION__ );
+		return $this->create_view(
+			__FUNCTION__,
+			$post->ID,
+			\get_the_title( $post ),
+			\get_the_excerpt( $post ),
+			View_Layout::WITH_SIDEBAR,
+			Hero_Type::NO_IMAGE
+		);
 	}
 
 	private function page( WP_Post $post, bool $sidebar, string $type = '' ): Current_View
@@ -121,7 +128,7 @@ final class View_Factory
 			\get_the_title( $post ),
 			\get_the_excerpt( $post ),
 			View_Layout::WITH_SIDEBAR,
-			Hero_Type::NO_IMAGE
+			Hero_Type::DISABLED
 		);
 	}
 
@@ -193,7 +200,7 @@ final class View_Factory
 			__( 'Search', 'helsinki-universal' ),
 			'',
 			View_Layout::DEFAULT,
-			Hero_Type::NO_IMAGE
+			Hero_Type::DISABLED
 		);
 	}
 
@@ -205,7 +212,7 @@ final class View_Factory
 			__( 'Not Found', 'helsinki-universal' ),
 			'',
 			View_Layout::NO_SIDEBAR,
-			Hero_Type::NO_IMAGE
+			Hero_Type::DISABLED
 		);
 	}
 
