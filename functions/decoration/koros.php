@@ -7,18 +7,26 @@ if ( ! function_exists('helsinki_koros_body_class') ) {
 }
 
 if ( ! function_exists('helsinki_koros') ) {
-	function helsinki_koros( string $id, bool $flipped = false ) {
-		$type = apply_filters(
-			'helsinki_koros_type',
-			helsinki_koros_type_basic()
-		);
+	function helsinki_koros(
+		string $id,
+		bool $flipped = false,
+		string $type = '',
+		string $name = null
+	): void {
+		if ( ! $type ) {
+			$type = apply_filters(
+				'helsinki_koros_type',
+				helsinki_koros_type_basic()
+			);
+		}
+
 		if ( $type ) {
 			get_template_part(
 				'partials/koros/element',
 				null,
 				array(
 					'id' => $id,
-					'name' => apply_filters( 'helsinki_koros_name', null, $type, $id ),
+					'name' => apply_filters( 'helsinki_koros_name', $name, $type, $id ),
 					'type' => $type,
 					'flipped' => apply_filters( 'helsinki_koros_flipped', $flipped, $type, $id ),
 				)
