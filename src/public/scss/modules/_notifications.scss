@@ -1,7 +1,19 @@
-.notifications .hds-notification{
-  margin-top: spacing('s');
+.notifications .hds-notification {
+  .hds-notification__body {
+    --font-size: #{fontsize-body('m')};
+  }
+
+  + .hds-notification {
+    margin-block-start: spacing('2-xs');
+  }
 }
 
-.has-hero .notifications .hds-notification:last-child {
-  margin-bottom: spacing('l');
+.has-hero .notifications .hds-notification {
+  &:first-child {
+    margin-block-start: spacing('l');
+  }
+
+  &:last-child {
+    margin-block-end: spacing('l');
+  }
 }
