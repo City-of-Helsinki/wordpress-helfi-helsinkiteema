@@ -35,3 +35,15 @@
     }
   }
 }
+
+.page:not(.has-hero) .content .content__container {
+  padding-top: spacing('layout-m');
+
+  @include breakpoint('m') {
+    padding-top: spacing('layout-l');
+  }
+
+  @include breakpoint('l') {
+    padding-top: spacing('layout-xl');
+  }
+}
