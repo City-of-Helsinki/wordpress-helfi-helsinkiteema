@@ -207,7 +207,7 @@ final class Hero_Hooks
 		);
 
 		if ( $this->view->hero_type()->value === $default_style ) {
-			$classes[] = 'has-default-style';
+			$setup->classes[] = 'has-default-style';
 		}
 	}
 }
