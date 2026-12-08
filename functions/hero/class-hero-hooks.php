@@ -14,7 +14,6 @@ use CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Layouts\Image_Text_He
 use CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Layouts\No_Image_Hero;
 use CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Layouts\Hero_Layout;
 use CityOfHelsinki\WordPress\Helsinki\Theme\Setup\Context\Current_View;
-use CityOfHelsinki\WordPress\Helsinki\Theme\Setup\Context\Hero_Type;
 
 final class Hero_Hooks
 {

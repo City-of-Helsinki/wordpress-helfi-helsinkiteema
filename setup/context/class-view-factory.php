@@ -8,6 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+use CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Hero_Type;
 use WP_Post;
 use WP_Post_Type;
 use WP_Term;
@@ -91,7 +92,9 @@ final class View_Factory
 		$layout = match( $template ) {
 			'template/no-sidebar.php' => View_Layout::NO_SIDEBAR,
 			'template/landing-page.php' => View_Layout::LANDING_PAGE,
-			default => $sidebar ? View_Layout::WITH_SIDEBAR : View_Layout::DEFAULT,
+			default => $sidebar
+				? View_Layout::WITH_SIDEBAR
+				: View_Layout::DEFAULT,
 		};
 
 		$hero_type = Hero_Type::NO_IMAGE;

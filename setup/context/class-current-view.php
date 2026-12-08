@@ -8,6 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+use CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Hero_Type;
+
 final class Current_View
 {
 	public function __construct(
