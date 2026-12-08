@@ -1,0 +1,20 @@
+.hero.has-no-image {
+  display: grid;
+  grid-template-columns: [full-start] 1fr [full-end];
+  grid-template-rows: [content-start] auto [content-end decoration-start] auto [decoration-end];
+
+  --content-area: content-start / full-start / content-end / full-end;
+  --koro-area: koro-start / full-start / koro-end / full-end;
+
+  .hero__container {
+    grid-area: var(--content-area);
+  }
+
+  .hds-koros {
+    grid-area: var(--koro-area);
+
+    > svg {
+      position: static;
+    }
+  }
+}
