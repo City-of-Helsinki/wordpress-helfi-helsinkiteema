@@ -28,34 +28,19 @@ final class Background_Image_Hero implements Hero_Layout
 		$this->apply_decoration( $this->setup );
 		$this->apply_image( $this->setup, $image_id );
 		$this->apply_full_width( $this->setup );
-
-		if ( $this->setup->image->exists() ) {
-			$image_url = \wp_get_attachment_image_url(
-				$this->setup->image->id,
-				\helsinki_image_size_full()
-			);
-
-			if ( $image_url ) {
-				$this->setup->image->styles = array_merge(
-					$this->setup->image->styles,
-					array(
-						'background-image' => sprintf(
-							'url(%s)',
-							\esc_url( $image_url )
-						),
-						'background-position' => 'center',
-						'background-size' => 'cover',
-					)
-				);
-			}
-		}
 	}
 
 	public function add_hooks(): void
 	{
 		$elements = new Hero_Elements( $this->setup );
 
-		\add_filter( 'helsinki_hero_koros_flipped', '__return_false' );
+		\add_filter(
+			'helsinki_koros_flipped',
+			array( $this, 'determine_koros_flip' ),
+			20, 3
+		);
+
+		\add_filter( 'helsinki_hero_image_fixed_size', '__return_false' );
 
 		\add_action(
 			$this->position->hook,
@@ -71,14 +56,17 @@ final class Background_Image_Hero implements Hero_Layout
 
 		\add_action( 'helsinki_hero_before', array( $elements, 'image' ), 20 );
 
-		\add_action( 'helsinki_hero_image', array( $elements, 'koros' ), 10 );
 		\add_action( 'helsinki_hero_image', array( $elements, 'caption' ), 11 );
 
-		\add_action( 'helsinki_hero_after', array( $elements, 'mobile_koros' ), 10 );
-		\add_action( 'helsinki_hero_after', array( $elements, 'mobile_image' ), 20 );
+		\add_action( 'helsinki_hero_after', array( $elements, 'koros' ), 10 );
 		\add_action( 'helsinki_hero_after', array( $elements, 'decoration' ), 30 );
 
-		\add_action( 'helsinki_hero_mobile_image', array( $elements, 'image_element' ), 10 );
-		\add_action( 'helsinki_hero_mobile_image', array( $elements, 'caption' ), 11 );
+		\add_action( 'helsinki_hero_image', array( $elements, 'image_element' ), 10 );
+		\add_action( 'helsinki_hero_image', array( $elements, 'mobile_koros' ), 10 );
+	}
+
+	public function determine_koros_flip( bool $flipped, string $type, string $id ): bool
+	{
+		return ( $id === 'page_hero_mobile' ) ? ( 'wave' !== $type ) : false;
 	}
 }
