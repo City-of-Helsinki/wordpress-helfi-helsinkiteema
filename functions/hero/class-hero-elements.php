@@ -14,10 +14,23 @@ final class Hero_Elements
 
 	public function element(): void
 	{
+		$wrap_classes = array( 'hero-aligner' );
+
+		if ( $this->setup->decoration ) {
+			$wrap_classes[] = 'has-decoration';
+		}
+
+		if ( $this->setup->image?->caption ) {
+			$wrap_classes[] = 'has-caption';
+		}
+
 		$name = \apply_filters( 'helsinki_hero_name', null );
 		$args = \apply_filters(
 			'helsinki_hero_args',
-			array( 'classes' => $this->setup->classes ),
+			array(
+				'wrap_classes' => $wrap_classes,
+				'classes' => $this->setup->classes
+			),
 			$name
 		);
 
@@ -132,7 +145,10 @@ final class Hero_Elements
 		);
 
 		if ( $image ) {
-			echo \helsinki_image_with_wrap( $image, true );
+			echo \helsinki_image_with_wrap(
+				$image,
+				\apply_filters( 'helsinki_hero_image_fixed_size', true )
+			);
 		}
 	}
 
