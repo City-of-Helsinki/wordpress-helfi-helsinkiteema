@@ -1,6 +1,7 @@
 .hero.has-image-left,
 .hero.has-image-right {
   --flex-direction: row;
+  --koros-background-color: #{$body-background-color};
 
   .hds-container {
     display: flex;
@@ -116,12 +117,5 @@
 [dir="rtl"] .hero.has-image-right.has-thumbnail {
   @include breakpoint('l') {
     --flex-direction: row-reverse;
-  }
-}
-
-body.blog {
-  .hero.has-image-left,
-  .hero.has-image-right {
-    margin-bottom: rem-calc(96);
   }
 }

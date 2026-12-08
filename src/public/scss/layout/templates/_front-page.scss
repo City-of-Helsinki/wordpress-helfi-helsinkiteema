@@ -6,11 +6,17 @@
 		padding-top: spacing('layout-s');
 		padding-bottom: spacing('layout-s');
 	}
+}
 
-	&.post-content {
-		font-size: fontsize-body(l);
-	}
+.front-page-section.post-content {
+  font-size: fontsize-body(l);
+  padding-top: 0;
 
+  > .hds-container {
+    > :first-child {
+      margin-top: 0;
+    }
+  }
 }
 
 //Styles to apply only if the element is a section-tag
@@ -20,11 +26,11 @@ section {
 		&:nth-child(2) {
 			padding-top: spacing('layout-m');
 		}
-	
-	
+
+
 		&:last-child {
 			padding-bottom: spacing('layout-xl');
 		}
-	
+
 	}
 }

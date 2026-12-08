@@ -17,6 +17,19 @@ $body-background-color: $white !default;
 $body-color: $black !default;
 
 /* ===== UTILITIES ===== */
+$primary-color: var(--primary-color);
+$primary-color-light: var(--primary-color-light);
+$primary-color-medium: var(--primary-color-medium);
+$primary-color-dark: var(--primary-color-dark);
+
+$primary-content-color: var(--primary-content-color);
+$primary-content-secondary-color: var(--primary-content-secondary-color);
+
+$secondary-color: var(--secondary-color);
+$secondary-content-color: var(--secondary-content-color);
+
+$accent-color: var(--accent-color);
+
 $info: var(--color-info) !default;
 $info-light: var(--color-info-light) !default;
 $info-dark: var(--color-info-dark) !default;

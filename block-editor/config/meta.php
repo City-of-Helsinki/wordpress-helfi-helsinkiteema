@@ -1,16 +1,16 @@
 <?php
 
-function helsinki_block_editor_hero_style_options() {
-	return array(
-		'diagonal' => esc_html__( 'Diagonal', 'helsinki-universal' ),
-		'background-image' => esc_html__( 'Background image', 'helsinki-universal' ),
-		'image-right' => esc_html__( 'Image on right', 'helsinki-universal' ),
-		'image-left' => esc_html__( 'Image on left', 'helsinki-universal' ),
-		'image-below' => esc_html__( 'Image below', 'helsinki-universal' ),
-	);
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
 }
 
-function helsinki_block_editor_meta_config() {
+use CityOfHelsinki\WordPress\Helsinki\Theme\Functions\Hero\Hero_Type;
+
+function helsinki_block_editor_hero_style_options(): array {
+	return Hero_Type::style_options();
+}
+
+function helsinki_block_editor_meta_config(): array {
 	return apply_filters(
 		'helsinki_block_editor_meta_config',
 		array(
@@ -64,16 +64,6 @@ function helsinki_block_editor_meta_config() {
 					'sanitize_callback' => 'helsinki_block_editor_meta_sanitize_string',
 				),
 			),
-			// array(
-			// 	'type' => 'page',
-			// 	'key' => 'hero_layout_full',
-			// 	'args' => array(
-			// 		'show_in_rest' => true,
-			// 		'single' => true,
-			// 		'type' => 'boolean',
-			// 		'sanitize_callback' => 'helsinki_block_editor_meta_sanitize_bool',
-			// 	),
-			// ),
 			array(
 				'type' => 'page',
 				'key' => 'hero_layout_style',
@@ -81,7 +71,7 @@ function helsinki_block_editor_meta_config() {
 					'show_in_rest' => true,
 					'single' => true,
 					'type' => 'string',
-					'default' => 'image-left',
+					'default' => Hero_Type::NO_IMAGE->value,
 					'sanitize_callback' => 'helsinki_block_editor_meta_sanitize_string',
 				),
 			),

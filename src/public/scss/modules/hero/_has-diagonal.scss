@@ -72,8 +72,6 @@
   }
 
   @include breakpoint('l') {
-    margin-bottom: rem-calc(96);
-
     .hero__container {
       position: relative;
       padding-top: spacing('layout-l');
@@ -142,8 +140,4 @@
       }
     }
   }
-}
-
-body.blog .hero.has-diagonal {
-  margin-bottom: rem-calc(96);
 }

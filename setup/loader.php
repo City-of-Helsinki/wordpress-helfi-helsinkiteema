@@ -87,7 +87,6 @@ function helsinki_files(): array {
 				'call-to-action',
 				'card',
 				'featured-image',
-				'hero',
 				'parts',
 				'related',
 				'table-of-contents',
@@ -126,6 +125,9 @@ function helsinki_files(): array {
 				'widgets',
 			],
 			'notifications' => [
+				'setup',
+			],
+			'hero' => [
 				'setup',
 			],
 			'classes',

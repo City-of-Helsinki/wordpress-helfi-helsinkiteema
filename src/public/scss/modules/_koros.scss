@@ -1,16 +1,16 @@
 .hds-koros {
-	background-color: $body-background-color;
+	background-color: var(--koros-background-color, $body-background-color);
 	position: relative;
 	z-index: 1;
 
 	> svg {
     margin-bottom: -1px;
-		height: $koros-size;
+		height: var(--koros-height, $koros-size);
 		width: 100%;
 
 		path,
 		polygon {
-			fill: $koros-background-color;
+			fill: var(--koros-fill-color, $koros-background-color);
 		}
 	}
 

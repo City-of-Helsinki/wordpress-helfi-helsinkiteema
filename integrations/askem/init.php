@@ -60,7 +60,7 @@ function feedback_scripts(): void {
 }
 
 function is_feedback_context(): bool {
-	return \is_page() || \is_singular( 'post' );
+	return (\is_page() && ! \is_front_page()) || \is_singular( 'post' );
 }
 
 function is_feedback_enabled(): bool {
