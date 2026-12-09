@@ -1,6 +1,10 @@
 .notifications .hds-notification {
   .hds-notification__body {
     --font-size: #{fontsize-body('m')};
+
+    p:last-child {
+      margin-bottom: 0;
+    }
   }
 
   + .hds-notification {
@@ -10,10 +14,10 @@
 
 .has-hero .notifications .hds-notification {
   &:first-child {
-    margin-block-start: spacing('l');
+    margin-block-start: spacing('s');
   }
 
   &:last-child {
-    margin-block-end: spacing('l');
+    margin-block-end: spacing('s');
   }
 }
