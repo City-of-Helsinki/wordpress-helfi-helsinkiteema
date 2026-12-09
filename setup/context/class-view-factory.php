@@ -73,13 +73,23 @@ final class View_Factory
 		return $this->page( $post, false, __FUNCTION__ );
 	}
 
-	private function posts_page( WP_Post $post ): Current_View
+	private function posts_page( ?WP_Post $post ): Current_View
 	{
+		if ( $post ) {
+			$id = $post->ID;
+			$title = \get_the_title( $post );
+			$description = \get_the_excerpt( $post );
+		} else {
+			$id = 0;
+			$title = \get_bloginfo( 'name' );
+			$description = '';
+		}
+
 		return $this->create_view(
 			__FUNCTION__,
-			$post->ID,
-			\get_the_title( $post ),
-			\get_the_excerpt( $post ),
+			$id,
+			$title,
+			$description,
 			View_Layout::WITH_SIDEBAR,
 			Hero_Type::NO_IMAGE
 		);
