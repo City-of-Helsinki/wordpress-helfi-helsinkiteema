@@ -6,7 +6,7 @@ msgstr ""
 "Language: \n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-10-31 18:13+0000\n"
+"POT-Creation-Date: 2026-12-09 10:22+0000\n"
 "X-Generator: Loco https://localise.biz/"
 
 #: functions/class-helsinki-link-symbol-handler.php:164
@@ -50,7 +50,7 @@ msgstr ""
 msgid "Back to top"
 msgstr ""
 
-#: block-editor/config/meta.php:6
+#: functions/hero/class-hero-type.php:24
 msgid "Background image"
 msgstr ""
 
@@ -87,7 +87,7 @@ msgid ""
 "checkbox active."
 msgstr ""
 
-#: functions/layout/topbar.php:72
+#: functions/layout/topbar.php:113
 msgid "City of Helsinki"
 msgstr ""
 
@@ -99,7 +99,7 @@ msgstr ""
 msgid "Close Menu"
 msgstr ""
 
-#: partials/notification/notice.php:5
+#: functions/notifications/class-notification-hooks.php:105
 msgid "Close notification"
 msgstr ""
 
@@ -201,7 +201,7 @@ msgctxt "Customizer section title"
 msgid "Language selector"
 msgstr ""
 
-#: customizer/config/notifications.php:16
+#: customizer/config/notifications.php:20
 msgctxt "Customizer section title"
 msgid "Notification"
 msgstr ""
@@ -272,7 +272,7 @@ msgctxt "default page template name"
 msgid "Basic page"
 msgstr ""
 
-#: block-editor/config/meta.php:5
+#: functions/hero/class-hero-type.php:25
 msgid "Diagonal"
 msgstr ""
 
@@ -282,6 +282,10 @@ msgstr ""
 
 #: customizer/config/header.php:30
 msgid "Disable topbar"
+msgstr ""
+
+#: functions/hero/class-hero-type.php:26
+msgid "Disabled"
 msgstr ""
 
 #: customizer/config/blog.php:20
@@ -313,7 +317,7 @@ msgid "Displays front page content set in Dashboard > Pages > {front page}."
 msgstr ""
 
 #: customizer/config/feedback-buttons.php:14
-#: customizer/config/notifications.php:24 customizer/config/settings.php:63
+#: customizer/config/notifications.php:28 customizer/config/settings.php:63
 #: customizer/config/sidebar.php:15
 msgid "Enabled"
 msgstr ""
@@ -361,7 +365,7 @@ msgstr ""
 msgid "Gallery images"
 msgstr ""
 
-#: functions/layout/topbar.php:96 partials/content/not-found.php:10
+#: functions/layout/topbar.php:137 partials/content/not-found.php:10
 #: partials/search/links.php:8
 msgid "Give feedback"
 msgstr ""
@@ -404,21 +408,21 @@ msgstr ""
 msgid "Icon"
 msgstr ""
 
-#: customizer/config/notifications.php:31
+#: customizer/config/notifications.php:35
 msgid ""
 "If Polylang is active and \"All\" is selected, use String translations to "
 "translate the notice."
 msgstr ""
 
-#: block-editor/config/meta.php:9
+#: functions/hero/class-hero-type.php:27
 msgid "Image below"
 msgstr ""
 
-#: block-editor/config/meta.php:8
+#: functions/hero/class-hero-type.php:28
 msgid "Image on left"
 msgstr ""
 
-#: block-editor/config/meta.php:7
+#: functions/hero/class-hero-type.php:29
 msgid "Image on right"
 msgstr ""
 
@@ -484,7 +488,7 @@ msgstr ""
 msgid "Landing Page"
 msgstr ""
 
-#: customizer/config/notifications.php:28
+#: customizer/config/notifications.php:32
 msgid "Language"
 msgstr ""
 
@@ -498,11 +502,11 @@ msgid ""
 "under Languages ​​> Translations."
 msgstr ""
 
-#: customizer/config/notifications.php:53
+#: customizer/config/notifications.php:57
 msgid "Link text"
 msgstr ""
 
-#: customizer/config/notifications.php:57
+#: customizer/config/notifications.php:61
 msgid "Link url"
 msgstr ""
 
@@ -540,6 +544,10 @@ msgstr ""
 msgid "Next page"
 msgstr ""
 
+#: functions/hero/class-hero-type.php:30
+msgid "No image"
+msgstr ""
+
 #: partials/content/none.php:17
 msgid "No posts have been published yet."
 msgstr ""
@@ -548,11 +556,11 @@ msgstr ""
 msgid "No results found."
 msgstr ""
 
-#: functions/layout/view.php:44
+#: functions/layout/view.php:44 setup/context/class-view-factory.php:225
 msgid "Not Found"
 msgstr ""
 
-#: partials/notification/notice.php:1
+#: functions/notifications/class-notification-hooks.php:102
 msgid "Notification"
 msgstr ""
 
@@ -633,7 +641,8 @@ msgstr ""
 msgid "Published:"
 msgstr ""
 
-#: functions/modules/notifications.php:73 partials/loop/entry/read-more.php:2
+#: functions/notifications/class-notification-hooks.php:87
+#: partials/loop/entry/read-more.php:2
 msgid "Read more"
 msgstr ""
 
@@ -666,7 +675,7 @@ msgctxt "RSS feed source(s)"
 msgid "This feed is fetched from %s."
 msgstr ""
 
-#: functions/layout/view.php:42
+#: functions/layout/view.php:42 setup/context/class-view-factory.php:213
 msgid "Search"
 msgstr ""
 
@@ -760,7 +769,7 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
-#: block-editor/metaboxes.php:45 customizer/config/notifications.php:49
+#: block-editor/metaboxes.php:45 customizer/config/notifications.php:53
 msgid "Text"
 msgstr ""
 
@@ -768,7 +777,7 @@ msgstr ""
 msgid "The feed result is cached for 12 hours by default."
 msgstr ""
 
-#: customizer/config/notifications.php:30
+#: customizer/config/notifications.php:34
 msgid ""
 "The notice will be displayed only, when the site is viewed on the selected "
 "language."
@@ -784,7 +793,7 @@ msgstr ""
 msgid "This author has not published any posts yet."
 msgstr ""
 
-#: customizer/config/notifications.php:45
+#: customizer/config/notifications.php:49
 msgid "Title"
 msgstr ""
 
@@ -801,7 +810,7 @@ msgstr ""
 msgid "Twitter"
 msgstr ""
 
-#: customizer/config/notifications.php:38
+#: customizer/config/notifications.php:42
 msgid "Type"
 msgstr ""
 

@@ -6,7 +6,7 @@ msgstr ""
 "Language: fi\n"
 "Language-Team: Suomi\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-10-31 18:14+0000\n"
+"PO-Revision-Date: 2026-12-09 10:23+0000\n"
 "X-Generator: Loco https://localise.biz/\n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
@@ -55,7 +55,7 @@ msgstr "Kirjoittaja"
 msgid "Back to top"
 msgstr "Takaisin ylös"
 
-#: block-editor/config/meta.php:6
+#: functions/hero/class-hero-type.php:24
 msgid "Background image"
 msgstr "Taustakuva"
 
@@ -98,7 +98,7 @@ msgstr ""
 "Tämä toiminnallisuus on poistumassa käytöstä, joten rakenna etusivun osiot "
 "etusivun lohkoeditorin kautta. Muista pitää 'Sisältö' -kohta aktiivisena."
 
-#: functions/layout/topbar.php:72
+#: functions/layout/topbar.php:113
 msgid "City of Helsinki"
 msgstr "Helsingin kaupunki"
 
@@ -110,7 +110,7 @@ msgstr "Sulje"
 msgid "Close Menu"
 msgstr "Sulje valikko"
 
-#: partials/notification/notice.php:5
+#: functions/notifications/class-notification-hooks.php:105
 msgid "Close notification"
 msgstr "Sulje ilmoitus"
 
@@ -215,7 +215,7 @@ msgctxt "Customizer section title"
 msgid "Language selector"
 msgstr "Kielivalikko"
 
-#: customizer/config/notifications.php:16
+#: customizer/config/notifications.php:20
 msgctxt "Customizer section title"
 msgid "Notification"
 msgstr "Ilmoitus"
@@ -288,7 +288,7 @@ msgctxt "default page template name"
 msgid "Basic page"
 msgstr "Perussivu"
 
-#: block-editor/config/meta.php:5
+#: functions/hero/class-hero-type.php:25
 msgid "Diagonal"
 msgstr "Diagonaali"
 
@@ -299,6 +299,10 @@ msgstr "Poista kaupungin oletuslogo käytöstä"
 #: customizer/config/header.php:30
 msgid "Disable topbar"
 msgstr "Poista apuvalikko käytöstä"
+
+#: functions/hero/class-hero-type.php:26
+msgid "Disabled"
+msgstr "Pois käytöstä"
 
 #: customizer/config/blog.php:20
 msgid "Display author"
@@ -331,7 +335,7 @@ msgstr ""
 "."
 
 #: customizer/config/feedback-buttons.php:14
-#: customizer/config/notifications.php:24 customizer/config/settings.php:63
+#: customizer/config/notifications.php:28 customizer/config/settings.php:63
 #: customizer/config/sidebar.php:15
 msgid "Enabled"
 msgstr "Käytössä"
@@ -379,7 +383,7 @@ msgstr "Etusivu"
 msgid "Gallery images"
 msgstr "Galleriakuvat"
 
-#: functions/layout/topbar.php:96 partials/content/not-found.php:10
+#: functions/layout/topbar.php:137 partials/content/not-found.php:10
 #: partials/search/links.php:8
 msgid "Give feedback"
 msgstr "Anna palautetta"
@@ -423,7 +427,7 @@ msgstr "https://www.artcloud.fi/"
 msgid "Icon"
 msgstr "Ikoni"
 
-#: customizer/config/notifications.php:31
+#: customizer/config/notifications.php:35
 msgid ""
 "If Polylang is active and \"All\" is selected, use String translations to "
 "translate the notice."
@@ -431,15 +435,15 @@ msgstr ""
 "Jos Polylang on aktiivisena ja \"Kaikki\" on valittuna, käytä Merkkijonojen "
 "käännöstä ilmoituksen kääntämiseksi."
 
-#: block-editor/config/meta.php:9
+#: functions/hero/class-hero-type.php:27
 msgid "Image below"
 msgstr "Kuva alapuolella"
 
-#: block-editor/config/meta.php:8
+#: functions/hero/class-hero-type.php:28
 msgid "Image on left"
 msgstr "Kuva vasemmalla"
 
-#: block-editor/config/meta.php:7
+#: functions/hero/class-hero-type.php:29
 msgid "Image on right"
 msgstr "Kuva oikealla"
 
@@ -505,7 +509,7 @@ msgstr "Päävalikko"
 msgid "Landing Page"
 msgstr "Laskeutumissivu"
 
-#: customizer/config/notifications.php:28
+#: customizer/config/notifications.php:32
 msgid "Language"
 msgstr "Kieli"
 
@@ -521,11 +525,11 @@ msgstr ""
 "Sivuston kieliversioiden linkkikohteita hallinoidaan ohjausnäkymän kohdasta "
 "Kielet > Käännökset."
 
-#: customizer/config/notifications.php:53
+#: customizer/config/notifications.php:57
 msgid "Link text"
 msgstr "Linkkiteksti"
 
-#: customizer/config/notifications.php:57
+#: customizer/config/notifications.php:61
 msgid "Link url"
 msgstr "Linkin osoite"
 
@@ -563,6 +567,10 @@ msgstr "Seuraava"
 msgid "Next page"
 msgstr "Seuraava sivu"
 
+#: functions/hero/class-hero-type.php:30
+msgid "No image"
+msgstr "Ilman kuvaa"
+
 #: partials/content/none.php:17
 msgid "No posts have been published yet."
 msgstr "Yhtään artikkelia ei ole vielä julkaistu."
@@ -571,11 +579,11 @@ msgstr "Yhtään artikkelia ei ole vielä julkaistu."
 msgid "No results found."
 msgstr "Ei hakutuloksia."
 
-#: functions/layout/view.php:44
+#: functions/layout/view.php:44 setup/context/class-view-factory.php:225
 msgid "Not Found"
 msgstr "Ei löytynyt"
 
-#: partials/notification/notice.php:1
+#: functions/notifications/class-notification-hooks.php:102
 msgid "Notification"
 msgstr "Ilmoitus"
 
@@ -656,7 +664,8 @@ msgstr "Julkaistu"
 msgid "Published:"
 msgstr "Julkaistu:"
 
-#: functions/modules/notifications.php:73 partials/loop/entry/read-more.php:2
+#: functions/notifications/class-notification-hooks.php:87
+#: partials/loop/entry/read-more.php:2
 msgid "Read more"
 msgstr "Lue lisää"
 
@@ -689,7 +698,7 @@ msgctxt "RSS feed source(s)"
 msgid "This feed is fetched from %s."
 msgstr "Tämä syöte haetaan %s."
 
-#: functions/layout/view.php:42
+#: functions/layout/view.php:42 setup/context/class-view-factory.php:213
 msgid "Search"
 msgstr "Haku"
 
@@ -787,7 +796,7 @@ msgstr "Suomenlinna"
 msgid "Tags"
 msgstr "Avainsanat"
 
-#: block-editor/metaboxes.php:45 customizer/config/notifications.php:49
+#: block-editor/metaboxes.php:45 customizer/config/notifications.php:53
 msgid "Text"
 msgstr "Teksti"
 
@@ -796,7 +805,7 @@ msgid "The feed result is cached for 12 hours by default."
 msgstr ""
 "Syötteen sisältö tallennetaan välimuistiin oletuksena 12 tunnin ajaksi."
 
-#: customizer/config/notifications.php:30
+#: customizer/config/notifications.php:34
 msgid ""
 "The notice will be displayed only, when the site is viewed on the selected "
 "language."
@@ -815,7 +824,7 @@ msgstr ""
 msgid "This author has not published any posts yet."
 msgstr "Kirjoittaja ei ole julkaissut vielä yhtään artikkelia."
 
-#: customizer/config/notifications.php:45
+#: customizer/config/notifications.php:49
 msgid "Title"
 msgstr "Otsikko"
 
@@ -832,7 +841,7 @@ msgstr "Spåra"
 msgid "Twitter"
 msgstr "Twitter"
 
-#: customizer/config/notifications.php:38
+#: customizer/config/notifications.php:42
 msgid "Type"
 msgstr "Tyyppi"
 
