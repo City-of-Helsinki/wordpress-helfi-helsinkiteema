@@ -102,7 +102,7 @@ function helsinki_polylang_available_languages(): array {
 		'echo'                   => 0,
 		'hide_if_empty'          => 1,
 		'hide_current'           => 0,
-		'display_names_as'       => 'name',
+		'show_labels'       	 => 'names',
 		'hide_if_no_translation' => 0,
 		'raw'                    => true
 	) );
