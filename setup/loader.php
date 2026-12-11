@@ -152,21 +152,6 @@ function helsinki_files(): array {
 		add_filter('helsinki_wp_rss_aggregator_active', '__return_true');
 	}
 
-	if ( defined( 'SBIVER' ) ) {
-		$files['integrations'][] = 'smash-balloon';
-		add_filter('helsinki_smash_balloon_active', '__return_true');
-	}
-
-	if ( defined('CFFVER') ) {
-		$files['integrations'][] = 'custom-facebook-feed';
-		add_filter('helsinki_custom_facebook_feed_active', '__return_true');
-	}
-
-	if ( defined( 'SWVER' ) ) {
-		$files['integrations'][] = 'sb-social-wall';
-		add_filter('helsinki_smash_balloon_social_wall_active', '__return_true');
-	}
-
 	if ( did_action( 'wordpress_helfi_cookie_consent_loaded' ) ) {
 		$files['integrations'][] = 'wp-helfi-cookie-consent';
 		add_filter( 'helsinki_cookie_consent_active', '__return_true' );
